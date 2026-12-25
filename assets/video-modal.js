@@ -11,8 +11,8 @@
   .ytm[open]{display:grid;place-items:center}
   .ytm .ytm-box{position:relative;width:min(1100px,92vw);display:grid;gap:12px}
   .ytm.short .ytm-box{width:min(420px,88vw)}
-  .ytm .ytm-frame{position:relative;aspect-ratio:16/9;max-width:100%;max-height:78vh;background:#000;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-  .ytm.short .ytm-frame{aspect-ratio:9/16;max-height:80vh;margin-inline:auto;height:80vh;width:auto}
+  .ytm .ytm-frame{position:relative;aspect-ratio:16/9;max-width:100%;max-height:calc(100dvh - 120px);background:#000;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .ytm.short .ytm-frame{aspect-ratio:9/16;max-height:min(72dvh,148vw);margin-inline:auto;height:80vh;width:auto}
   .ytm iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .ytm .ytm-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;color:#F2F4F6;font:500 14px/1.3 system-ui,-apple-system,sans-serif}
   .ytm .ytm-bar a{color:#F2F4F6;opacity:.75}
@@ -53,7 +53,7 @@
 
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href]');
-    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (!a || dlg.contains(a) || a.hasAttribute("data-external") || e.metaKey || e.ctrlKey || e.shiftKey) return;
     const m = a.href.match(ID_RE);
     if (!m) return;
     e.preventDefault();

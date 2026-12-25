@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anthony J. Brown · Jacksonville community advocate</title>
-<meta name="description" content="Anthony J. Brown — Jacksonville community advocate and founder of Red Alliance for Justice. Every neighborhood deserves its fair share.">
+<meta name="description" content="Anthony J. Brown — Jacksonville community advocate and co-founder of Red Alliance for Justice. Every neighborhood deserves its fair share.">
 <link rel="canonical" href="https://tonystangent.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tonystangent.com/">
 <meta property="og:title" content="Anthony J. Brown · Jacksonville community advocate">
-<meta property="og:description" content="Community advocate and founder of Red Alliance for Justice. Every neighborhood deserves its fair share.">
+<meta property="og:description" content="Community advocate and co-founder of Red Alliance for Justice. Every neighborhood deserves its fair share.">
 <meta property="og:image" content="https://tonystangent.com/assets/share-home.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -332,7 +332,7 @@ ol.record{margin:0;padding:0}
 @media (max-width:860px){.ways{grid-template-columns:1fr}}
 .dates{margin-top:56px;background:var(--mist);padding:30px clamp(20px,3vw,36px);display:grid;gap:18px}
 .dates h3{font-size:1rem;letter-spacing:.14em;text-transform:uppercase}
-.drow{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.drow{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .drow div{padding:4px 18px 4px 0;display:grid;gap:2px;border-left:1px solid var(--rule);padding-left:18px}
 .drow div:first-child{border-left:0;padding-left:0}
 .drow b{font:800 1.25rem/1.2 var(--sans);color:var(--navy)}
@@ -368,21 +368,76 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
   .vcard .meta{padding:10px 14px;gap:3px}
   .vcard h3{font-size:.95rem}
 }
+html{scroll-padding-top:94px}
+.hero{background:var(--navy);padding-block:clamp(40px,5vw,72px)}
+.hero-grid{grid-template-columns:1.02fr 1fr;gap:4vw}
+.hero h1{color:white;font-size:clamp(2.7rem,4.65vw,4rem);letter-spacing:-.045em;line-height:1.04;text-wrap:initial}
+.hero h1 span{color:#ffb1a6;white-space:nowrap}
+.hero .eyebrow{color:white;display:flex;align-items:center;gap:12px}
+.hero .eyebrow:before{content:"";width:32px;height:3px;background:#ed7166}
+.hero .lead{color:#e1e7f2;font-size:1.17rem;line-height:1.5}
+.hero .btn{padding:16px 17px;font-size:.81rem;letter-spacing:.05em}
+.hero .btn.outline{border-color:#b6c3d7;color:white}
+.hero .btn.outline:hover{background:white;color:var(--navy)}
+.feature{margin:0;position:relative;display:block;isolation:isolate;overflow:hidden;aspect-ratio:1.1;background:#101927;text-decoration:none}
+.feature img{width:100%;height:100%;object-fit:cover;object-position:32% center;transition:transform .4s}
+
+.feature .caption{position:absolute;inset:auto 0 0;padding:92px 6% 6%;display:flex;align-items:center;gap:18px;color:white;font:700 clamp(1.35rem,2vw,1.85rem)/1.2 var(--sans);background:linear-gradient(transparent,rgba(6,14,27,.97))}
+.feature small{display:block;font:700 .76rem/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:6px}
+.vcard .th img{position:relative}
+.signup .wrap{grid-template-columns:1fr auto}
+.signup h3 small{line-height:1.5}
+.btn{white-space:normal;text-align:center;line-height:1.25}
+.mainnav a[href="#involved"]{display:none}
+.mainnav{gap:15px;font-size:.78rem}
+header.site .wrap{gap:14px}
+.mainnav.open a[href="#involved"]{display:block}
+@media(min-width:1050px){.record{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:1240px){.mainnav.open{max-height:calc(100dvh - 80px);overflow:auto}}
+@media(max-width:860px){
+.hero-grid,.signup .wrap{grid-template-columns:1fr}
+.feature{aspect-ratio:16/9}
+.hero .actions{margin-top:21px}
+.hero .lead{margin-top:16px}
+.hero-grid{gap:26px}
+.signup .btn{justify-self:start}
+}
+@media(max-width:540px){
+header.site .wrap{min-height:68px}
+.wordmark b{font-size:clamp(1.02rem,5vw,1.36rem)}
+.hero{padding-block:32px}
+.hero .eyebrow{font-size:.7rem;letter-spacing:.09em}
+.hero h1{font-size:clamp(2.1rem,9.6vw,3.25rem)}
+.hero .lead{font-size:1.08rem}
+.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hero .btn{font-size:.78rem;padding:12px 8px}
+.feature .caption{padding:55px 15px 15px;gap:13px;font-size:1.23rem}
+.circle{width:45px;height:45px}
+.feature small{font-size:.7rem}
+}
+.issueLabel{display:none}
+.shareIssue{font-weight:700}
+@media(max-width:960px){
+.ftabs{display:none}
+.issueLabel{display:grid;gap:8px;padding:18px;font:700 1rem var(--sans);color:var(--navy);border-bottom:1px solid var(--rule)}
+#issueSelect{min-width:0;width:100%;font:600 1rem var(--sans);background:white;color:var(--navy);border:1px solid #8794aa;padding:12px 6px;border-radius:3px}
+}
+@media(max-width:420px){
+.figs{grid-template-columns:1fr}
+.figs div{grid-template-columns:110px 1fr;align-items:center;padding-right:0}
+.figs b{font-size:1.6rem}
+.feature small{font-size:.65rem;letter-spacing:.06em}
+}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="43e3ef21-c611-4b82-93eb-3fdca7235abe" data-domains="tonystangent.com"></script>
+<script>
+window.jaxDays = function(){
+  const [month, day, year] = new Date().toLocaleDateString('en-US',{timeZone:'America/New_York'}).split('/').map(Number);
+  return Math.max(0,(Date.UTC(2027,2,9)-Date.UTC(year,month-1,day))/86400000);
+};
+</script>
 </head>
 <body>
-
-<a class="vbar" href="races.html" data-umami-event="Home banner: races">
-  <span class="wrap"><b>2027 voter guide</b><span class="long">Who's running for City Council in 2027, and who's paying for their campaigns?</span><u><span class="long">See every race</span><span class="short">Who's running &amp; who's paying</span> &rarr;</u></span>
-</a>
-
-<div class="utility">
-  <div class="wrap">
-    <span>Jacksonville, Florida</span>
-    <span><a href="#involved">Volunteer</a> &nbsp;·&nbsp; <a href="#signup">Stay informed</a></span>
-  </div>
-</div>
 
 <header class="site" id="hdr">
   <div class="wrap">
@@ -392,7 +447,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
       <a href="#priorities">Promise tracker</a>
       <a href="#durkeeville">Durkeeville</a>
       <a href="#meet">Meet Anthony</a>
-      <a href="#media">Media</a>
+      <a href="#media">Watch</a>
       <a href="#involved">Get involved</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav">Menu</button>
@@ -406,18 +461,18 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Community advocate · Founder, Red Alliance for Justice</p>
+      <p class="eyebrow">Jacksonville, Florida &nbsp; / &nbsp; Since 2006</p>
       <h1>Every neighborhood deserves its <span>fair share.</span></h1>
-      <p class="lead">Anthony J. Brown has spent nearly twenty years making sure Jacksonville's Northside gets the same basics as everywhere else. He isn't running for office. He tracks whether City Hall keeps its promises, and shows voters who's running and who's paying.</p>
+      <p class="lead">Anthony J. Brown works with Jacksonville’s Northside residents to get safer streets, better drainage and a voice in City Hall decisions.</p>
       <div class="actions">
-        <a class="btn" href="races.html" data-umami-event="Hero: voter guide">Open the 2027 voter guide</a>
-        <a class="btn outline" href="#priorities" data-umami-event="Hero: promise tracker">Track City Hall's promises</a>
+        <a class="btn" href="#priorities">Promise tracker</a>
+        <a class="btn outline" href="races.html">2027 voter guide</a>
       </div>
     </div>
-    <div class="portrait">
-      <div class="frame"><img src="assets/anthony.jpeg" alt="Anthony J. Brown"></div>
-      <div class="cap">Anthony J. Brown<small>Jacksonville, Florida</small></div>
-    </div>
+    <figure class="feature">
+      <img src="assets/interview.jpg" alt="Anthony Brown speaking into a microphone on The Slide" fetchpriority="high">
+      <figcaption class="caption"><span>Anthony J. Brown<small>Co-founder, Red Alliance for Justice</small></span></figcaption>
+    </figure>
   </div>
 </section>
 
@@ -457,7 +512,8 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
     <div class="sec-head center"><p class="eyebrow">City Hall promise tracker</p><h2>Seven fights for the Northside</h2><hr class="rule-red"><p class="lead">What Anthony pushes for as an advocate, and whether the City of Jacksonville has kept the promises it already made. He isn't running for office. These are the city's promises, not campaign pledges. Select a fight to see the record.</p></div>
     <div class="score" id="score" aria-label="Promise tracker totals"></div>
     <div class="fights">
-      <div class="ftabs" role="tablist" aria-label="Seven fights" id="ftabs"></div>
+      <label class="issueLabel">Choose an issue<select id="issueSelect"></select></label>
+      <div class="ftabs" role="tablist" aria-orientation="vertical" aria-label="Seven fights" id="ftabs"></div>
       <div class="fpanel" role="tabpanel" id="fpanel" aria-live="polite"></div>
     </div>
     <div class="legend" id="legend"></div>
@@ -495,7 +551,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
     <div>
       <div class="sec-head"><p class="eyebrow">Meet Anthony</p><h2>A neighbor who shows up, and keeps showing up.</h2><hr class="rule-red"></div>
       <div class="body">
-        <p>Anthony J. Brown has organized in Jacksonville since 2006. He founded <strong>Red Alliance for Justice</strong>, a community group that meets every month in New Town. It works to repair neighborhoods shaped by redlining, the 1968 consolidation, and decades of uneven city investment.</p>
+        <p>Anthony J. Brown has organized in Jacksonville since 2006. He co-founded <strong>Red Alliance for Justice</strong>, a community group that meets every month in New Town. It works to repair neighborhoods shaped by redlining, the 1968 consolidation, and decades of uneven city investment.</p>
         <p>He served as co-chair of the Economic Committee and on the executive board of the <strong>NAACP Jacksonville Branch</strong>. He has also founded youth and community programs including Soul Fresh, Students to Troops, Operation Tiger Paw, and Restoration of Pride.</p>
         <p>Through his program <em>Tony's Tangent</em> and the panel show <em>Political Bombcast</em>, Anthony has taken residents street by street through the city's history and its budget. He shows where the investment went and where it didn't. His belief is simple: <em>when we improve our zip codes, we improve all of Jacksonville.</em></p>
       </div>
@@ -505,7 +561,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
       <dl>
         <div><dt>Hometown</dt><dd>Jacksonville, Florida</dd></div>
         <div><dt>Community organizing</dt><dd>Since 2006</dd></div>
-        <div><dt>Founder</dt><dd>Red Alliance for Justice</dd></div>
+        <div><dt>Co-founder</dt><dd>Red Alliance for Justice</dd></div>
         <div><dt>Civic leadership</dt><dd>NAACP Jacksonville Branch: Economic Committee co-chair, Executive Board</dd></div>
         <div><dt>Programs founded</dt><dd>Soul Fresh · Students to Troops · Operation Tiger Paw · Restoration of Pride</dd></div>
         <div><dt>Media</dt><dd>Host, Tony's Tangent · Co-host, Political Bombcast</dd></div>
@@ -519,9 +575,10 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
   <div class="wrap">
     <div class="sec-head"><p class="eyebrow">A record of advocacy</p><h2>Two decades on the Northside</h2><p class="lead">Before anyone asked him to, Anthony was at the meetings, on the corners, and in front of the camera.</p></div>
     <ol class="record">
-      <li><span class="yr">2006</span><h3>Begins organizing</h3><p>Starts nearly twenty years of community advocacy on Jacksonville's Northside.</p></li>
+      <li><span class="yr">2006</span><h3>Begins organizing</h3><p>Begins his community work on Jacksonville's Northside.</p></li>
       <li><span class="yr">2021</span><h3>Maps redlining for his neighbors</h3><p>Lays the city's old lending maps over today's neighborhoods, and joins urban planner Ennis Davis on remedies.</p></li>
       <li><span class="yr">2022</span><h3>Challenges the district lines</h3><p>As NAACP economic committee co-chair, speaks out on the city's redistricting map. Red Alliance holds its first town hall.</p></li>
+      <li><span class="yr">2024</span><h3>City Council recognizes redlining</h3><p>On April 9, Jacksonville voted 19–0 to address the lasting effects of redlining. <a href="https://jaxcityc.legistar.com/MeetingDetail.aspx?GUID=00207A37-740F-4F74-AD41-16035CB1582B&amp;ID=1189738">Read resolution 2024-0216-A in the meeting record</a>.</p></li>
       <li><span class="yr">2025</span><h3>Fights for a Neighborhood Bill of Rights</h3><p>Leads Red Alliance in pressing to codify basic-service rights and to repurpose a morgue built on a residential Brentwood street.</p></li>
     </ol>
   </div>
@@ -547,7 +604,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 <!-- ========== MEDIA ========== -->
 <section id="media">
   <div class="wrap">
-    <div class="sec-head center"><p class="eyebrow">Media</p><h2>Watch Anthony</h2><hr class="rule-red"></div>
+    <div class="sec-head center"><p class="eyebrow">In the community</p><h2>Watch Anthony in Jacksonville</h2><hr class="rule-red"></div>
     <div class="mfilter" role="group" aria-label="Filter videos" id="mfilter"></div>
     <div class="mgrid" id="mgrid"></div>
     <div class="channels" style="margin-top:24px"><button class="btn outline" type="button" id="mmore" hidden></button></div>
@@ -563,27 +620,28 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
   <div class="wrap">
     <div class="sec-head center"><p class="eyebrow">Get involved</p><h2>This work takes all of us</h2><hr class="rule-red"></div>
     <div class="ways">
-      <div class="way">
+      <div class="way" id="meeting">
         <p class="eyebrow">Attend</p>
         <h3>Come to a meeting</h3>
         <p>Red Alliance for Justice meets every third Thursday at True Church of the Living God on State Street in New Town.</p>
-        <p>Next meeting: <strong id="nextMeet">—</strong></p>
+        <p>Next third Thursday · <strong id="nextMeet">—</strong></p>
+        <a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=True+Church+of+the+Living+God+1405+West+State+Street+Jacksonville+FL" target="_blank" rel="noopener">Open map</a>
       </div>
       <div class="way">
         <p class="eyebrow">Volunteer</p>
         <h3>Lend a hand</h3>
         <p>Document problems on your block, help at town halls, speak at City Council, or share what you know about your neighborhood's history.</p>
-        <a class="btn outline" href="#signup">Sign up to volunteer</a>
+        <a class="btn outline" href="https://jaxcityc.granicus.com/ViewPublisher.php?view_id=1" target="_blank" rel="noopener">Council meetings</a>
       </div>
       <div class="way">
         <p class="eyebrow">Vote</p>
         <h3>Make sure you're registered</h3>
         <p>Jacksonville elects its mayor, sheriff, and all 19 City Council members in 2027. Check your registration with the Duval County Supervisor of Elections.</p>
-        <a class="btn outline" href="https://www.duvalelections.gov/" target="_blank" rel="noopener">Check registration</a>
+        <a class="btn outline" href="https://www.duvalelections.gov/205/My-Voter-Status" target="_blank" rel="noopener">Check registration</a>
       </div>
     </div>
     <div class="dates">
-      <h3>Key dates for Jacksonville voters</h3>
+      <h3>Key dates for Jacksonville voters</h3><p><a href="https://www.duvalelections.gov/361/2027-Important-Dates-and-Deadlines">Official Duval County election calendar</a></p>
       <div class="drow" id="drow"></div>
     </div>
   </div>
@@ -593,13 +651,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 <div class="signup" id="signup">
   <div class="wrap">
     <h3>Stay informed<small>Updates on the issues facing our neighborhoods.</small></h3>
-    <form id="signupForm" novalidate>
-      <input id="s-name" name="name" autocomplete="name" placeholder="Full name" aria-label="Full name">
-      <input id="s-email" name="email" type="email" autocomplete="email" placeholder="Email address" aria-label="Email address">
-      <input id="s-zip" name="zip" inputmode="numeric" maxlength="5" placeholder="ZIP" aria-label="ZIP code">
-      <button class="btn" type="submit">Sign up</button>
-    </form>
-    <p class="ok" id="signupOk" hidden></p>
+    <a class="btn light" href="https://www.youtube.com/@tonystangentanthonybrown6708" target="_blank" rel="noopener">Follow Tony’s Tangent</a>
   </div>
 </div>
 
@@ -608,11 +660,11 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div class="wm"><b>Anthony J. Brown</b><p style="margin-top:10px;max-width:40ch">Community advocate and founder of Red Alliance for Justice. Jacksonville, Florida.</p></div>
-      <div><h4>Explore</h4><ul><li><a href="races.html">2027 voter guide</a></li><li><a href="#priorities">Promise tracker</a></li><li><a href="#durkeeville">Durkeeville</a></li><li><a href="#meet">Meet Anthony</a></li><li><a href="#media">Media</a></li></ul></div>
+      <div class="wm"><b>Anthony J. Brown</b><p style="margin-top:10px;max-width:40ch">Community advocate and co-founder of Red Alliance for Justice. Jacksonville, Florida.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="races.html">2027 voter guide</a></li><li><a href="#priorities">Promise tracker</a></li><li><a href="#durkeeville">Durkeeville</a></li><li><a href="#meet">Meet Anthony</a></li><li><a href="#media">Watch</a></li></ul></div>
       <div><h4>Follow</h4><ul><li><a href="https://www.youtube.com/@tonystangentanthonybrown6708" target="_blank" rel="noopener">Tony's Tangent on YouTube</a></li><li><a href="https://www.youtube.com/@PoliticalBombcast" target="_blank" rel="noopener">Political Bombcast on YouTube</a></li></ul></div>
     </div>
-    <div class="legal"><span>© 2026 Anthony J. Brown</span><span>Facts on this site link to their public sources.</span></div>
+    <div class="legal"><span>© <span id="year">2026</span> Anthony J. Brown</span><span>Facts on this site link to their public sources.</span></div>
   </div>
 </footer>
 
@@ -620,7 +672,8 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 (() => {
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const today = new Date(); today.setHours(0,0,0,0);
+  const today = new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})); today.setHours(0,0,0,0);
+  $('#year').textContent=today.getFullYear();
   const N4J = "https://www.news4jax.com/news/local/2025/08/22/community-group-based-in-jacksonvilles-new-town-neighborhood-continues-fight-against-redlining/";
 
   /* header shadow + mobile menu */
@@ -639,11 +692,11 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
   };
   const F = [
     {t:"Repair what redlining broke", says:"Flooding is a classic example of redlining and neglect.",
-     track:[["2026","$115M Eastside benefits agreement","Jaguars stadium deal. Ordinance passed February 2026; grants committee seated by June.","progress"],["Today","A comparable agreement for the Northside","New Town, Durkeeville, and Brentwood were redlined in the same era. No similar investment agreement exists for them.","notstarted"]],
+     track:[["2024","Recognize the lasting effects of redlining","Council passed resolution 2024-0216-A by a 19–0 vote on April 9. The resolution commits the city to addressing the harm. It does not establish a repair fund.","kept"],["2026","$115M Eastside benefits agreement","Jaguars stadium deal. Ordinance passed February 2026; grants committee seated by June.","progress"],["Today","A comparable agreement for the Northside","New Town, Durkeeville, and Brentwood were redlined in the same era. No similar investment agreement exists for them.","notstarted"]],
      facts:[["1937","redlining maps drawn"],["$115M","set aside for the Eastside"]],
      now:["Redlined neighborhoods like New Town, Durkeeville, and the Eastside still trail the city on income, health, and infrastructure.","The Eastside's $115M comes from the city ($40M) and the Jaguars ($75M over 30 years)."],
      plan:["A repair fund for formerly redlined zip codes, with dedicated multi-year dollars.","Capital access for Black-owned businesses and first-time homebuyers.","Annual public reporting on city spending by neighborhood."],
-     vid:["uVI7ZC1mFoM","Redlining in Jacksonville"], src:[["News4JAX",N4J],["Jax Daily Record","https://www.jaxdailyrecord.com/news/2026/feb/10/council-passes-plan-to-distribute-40-million-to-eastside-neighborhood"]]},
+     vid:["uVI7ZC1mFoM","Redlining in Jacksonville"], src:[["Council vote","https://jaxcityc.legistar.com/MeetingDetail.aspx?GUID=00207A37-740F-4F74-AD41-16035CB1582B&ID=1189738"],["News4JAX",N4J],["Jax Daily Record","https://www.jaxdailyrecord.com/news/2026/feb/10/council-passes-plan-to-distribute-40-million-to-eastside-neighborhood"]]},
     {t:"Deliver the basics, on schedule", says:"Who decides where necessities are put in a neighborhood?",
      track:[["1968","Sewer service for consolidated neighborhoods","About 35 neighborhoods, many of them Black, are still being moved off septic tanks. 400+ homes connected 2023–26.","partial"],["2026","Christobel septic-to-sewer","EPA grant of about $6.7M to connect roughly 500 homes in Northwest Jacksonville by late 2028.","progress"]],
      facts:[["~35","neighborhoods still on septic"],["$25M","FY27 septic phase-out"],["400+","homes connected, 2023–26"]],
@@ -696,7 +749,9 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
   ftabs.innerHTML = F.map((f,i) => `<button class="ftab" role="tab" id="ft-${i}" aria-controls="fpanel"><span class="n num">${String(i+1).padStart(2,'0')}</span><span>${esc(f.t)}</span><span class="dots" aria-hidden="true">${f.track.map(r => `<i style="--c:${ST[r[3]][1]}"></i>`).join('')}</span></button>`).join('');
   function showFight(i){
     const f = F[i];
+    if(location.hash.startsWith('#fight-')) history.replaceState(null,'','#fight-'+(i+1));
     [...ftabs.children].forEach((b,j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; });
+    $('#issueSelect').value=String(i);
     fpanel.setAttribute('aria-labelledby', 'ft-' + i);
     fpanel.innerHTML = `
       <div><span class="kick">Fight ${i+1} of ${F.length}</span><h3>${esc(f.t)}</h3></div>
@@ -708,9 +763,16 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
         <div><h4>The situation</h4><ul>${f.now.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
         <div><h4>Anthony's approach</h4><ul>${f.plan.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
       </div>
-      <div class="ffoot">${f.vid ? `<a class="watch" href="${yt(f.vid[0], f.vid[2])}" data-title="${esc(f.vid[1])}">▶ Watch: ${esc(f.vid[1])}</a>` : ''}<span>Sources: ${f.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(', ')}</span></div>`;
+      <div class="ffoot"><a href="#fight-${i+1}" class="shareIssue">Copy issue link</a>${f.vid ? `<a class="watch" href="${yt(f.vid[0], f.vid[2])}" data-title="${esc(f.vid[1])}">▶ Watch: ${esc(f.vid[1])}</a>` : ''}<span>Sources: ${f.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(', ')}</span></div>`;
   }
-  ftabs.addEventListener('click', e => { const b = e.target.closest('.ftab'); if (b) showFight([...ftabs.children].indexOf(b)); });
+  fpanel.addEventListener('click', async e=>{
+    const a=e.target.closest('.shareIssue');
+    if(!a || !navigator.clipboard) return;
+    e.preventDefault();
+    try{await navigator.clipboard.writeText(a.href); a.textContent='Link copied';}
+    catch{location.hash=a.hash;}
+  });
+  ftabs.addEventListener('click' , e => { const b = e.target.closest('.ftab'); if (b) showFight([...ftabs.children].indexOf(b)); });
   ftabs.addEventListener('keydown', e => {
     const bs = [...ftabs.children], c = bs.indexOf(document.activeElement); if (c < 0) return;
     let n = null;
@@ -718,7 +780,21 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
     if (['ArrowUp','ArrowLeft'].includes(e.key)) n = (c - 1 + bs.length) % bs.length;
     if (n !== null) { e.preventDefault(); bs[n].focus(); showFight(n); }
   });
-  showFight(0);
+  function openFight(){
+    const m=location.hash.match(/^#fight-([1-7])$/);
+    showFight(m ? Number(m[1])-1 : 0);
+    if(m){
+      ftabs.parentElement.scrollIntoView();
+      const b=ftabs.querySelector('[aria-selected=true]');
+      ftabs.scrollLeft=b.offsetLeft-ftabs.firstElementChild.offsetLeft;
+    }
+  }
+  openFight();
+  const picker=$('#issueSelect');
+  picker.innerHTML=F.map((f,i)=>`<option value="${i}">${i+1}. ${esc(f.t)}</option>`).join('');
+  picker.value=String([...ftabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true'));
+  picker.onchange=()=>showFight(Number(picker.value));
+  addEventListener('hashchange',()=>{if(location.hash.startsWith('#fight-')) openFight()});
 
   /* Durkeeville phases */
   const PH = [
@@ -735,13 +811,19 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 
   /* media */
   const V = [
+    {id:"PvteQTo23Jo", t:"Beyond the Store with Anthony Brown", k:"The Slide", d:"Watch on YouTube · Age restricted", c:"Conversations"},
+    {id:"ovpojLmlDWA", t:"Inside a New Town meeting on redlining", k:"News4JAX", d:"August 2025", c:"Red Alliance"},
+    {id:"WbcIxA2s0Rk", t:"Willie on preventing violence in Jacksonville", k:"Political Bombcast", d:"Melanin Market · 2023", c:"Melanin Market"},
+    {id:"BP6_NNUVWCw", t:"Anthony talks with Al Jackson", k:"Political Bombcast", d:"Melanin Market · 2023", c:"Melanin Market"},
+    {id:"8dmkXmt0XHY", t:"Michael 4X on community outreach", k:"Political Bombcast", d:"Melanin Market · 2023", c:"Melanin Market"},
+    {id:"J9qzm23aWxo", t:"An invitation to the Red Alliance town hall", k:"Tony's Tangent", d:"Archive · 2022", c:"Red Alliance"},
     {id:"uVI7ZC1mFoM", t:"Redlining in Jacksonville", k:"Tony's Tangent", d:"July 2021", c:"Issues"},
     {id:"P4BmCy_Ydes", t:"Accountability of those we have elected", k:"Tony's Tangent", d:"January 2021", c:"Issues"},
     {id:"cZDAS9-8LzU", t:"Have's and Have Nots, part 2", k:"Tony's Tangent", d:"July 2021", c:"Issues"},
     {id:"43KQfdQ6Er0", t:"Should anyone live here?", k:"Tony's Tangent", d:"September 2021", c:"Issues"},
     {id:"9z6xLzVxg-A", t:"Red Alliance demands answers on the Brentwood morgue", k:"Community coverage", d:"June 2025", c:"Red Alliance", sh:1},
     {id:"fFggm8pp--8", t:"Red Alliance for Justice of Jacksonville", k:"Community coverage", d:"June 2025", c:"Red Alliance", sh:1},
-    {id:"eSmW-rI6990", t:"Melanin Market 2023 with State Rep. Angie Nixon", k:"Political Bombcast", d:"July 2023", c:"Conversations"},
+    {id:"eSmW-rI6990", t:"Melanin Market 2023 with State Rep. Angie Nixon", k:"Political Bombcast", d:"July 2023", c:"Melanin Market"},
     {id:"KDY-O0amDGM", t:"Discussing education", k:"Political Bombcast", d:"August 2023", c:"Conversations"},
     {id:"ibEbCBt_kGU", t:"Relationships with life, with Dr. Linda J. Hart", k:"Political Bombcast", d:"September 2023", c:"Conversations"}
   ];
@@ -756,8 +838,8 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
     const list = V.filter(v => c === 'All' || v.c === c), cut = !mall && list.length > 3;
     mmore.hidden = !cut; if (cut) mmore.textContent = `Show all ${list.length} videos`;
     mg.innerHTML = (cut ? list.slice(0, 3) : list).map(v => `
-      <a class="vcard" href="${yt(v.id, v.sh)}" data-title="${esc(v.t)}">
-        <div class="th"><span class="fb">${esc(v.t)}</span><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true">▶</span></div>
+      <a class="vcard" ${v.id==='PvteQTo23Jo'?'target="_blank" rel="noopener" data-external':''} href="${yt(v.id, v.sh)}" data-title="${esc(v.t)}">
+        <div class="th"><span class="fb">${esc(v.t)}</span><img src="${v.id==='PvteQTo23Jo'?'assets/interview.jpg':'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg'}"  alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true">▶</span></div>
         <div class="meta"><span class="kind">${esc(v.k)}</span><h3>${esc(v.t)}</h3><small>${esc(v.d)}</small></div>
       </a>`).join('');
   };
@@ -769,20 +851,15 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
   let nm = thirdThu(today.getFullYear(), today.getMonth());
   if (nm < today) nm = thirdThu(today.getFullYear(), today.getMonth() + 1);
   $('#nextMeet').textContent = nm.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-  const D = [[new Date(2026,10,3),"Amendment 3 passed statewide"],[new Date(2027,0,11),"Candidate qualifying opens (through Jan. 15)"],[new Date(2027,1,8),"Voter registration deadline"],[new Date(2027,2,9),"First city election"],[new Date(2027,4,18),"General city election"]];
+  const D = [[new Date(2027,0,11),"Candidate qualifying opens (through Jan. 15)"],[new Date(2027,1,8),"Voter registration deadline"],[new Date(2027,2,9),"First city election"],[new Date(2027,4,18),"General city election"]];
   const nx = D.findIndex(d => d[0] >= today);
   $('#drow').innerHTML = D.map((d,i) => `<div class="${d[0] < today ? 'past' : i === nx ? 'next' : ''}"><b class="num">${d[0].toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</b><span>${esc(d[1])}</span></div>`).join('');
 
-  /* signup */
-  $('#signupForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const f = e.target, name = f.name.value.trim(), email = f.email.value.trim();
-    if (!name) { f.name.focus(); f.name.style.borderColor = '#E9A3A3'; return; }
-    if (!/^\S+@\S+\.\S+$/.test(email)) { f.email.focus(); f.email.style.borderColor = '#E9A3A3'; return; }
-    if (window.umami) window.umami.track('Sign-up form submitted');
-    f.hidden = true;
-    const ok = $('#signupOk'); ok.hidden = false;
-    ok.innerHTML = `<strong>Thank you, ${esc(name.split(' ')[0])}.</strong> You'll hear from us soon. <span style="opacity:.6;font-size:.85em">(Preview build: nothing was sent.)</span>`;
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape' && nav.classList.contains('open')){mb.click();mb.focus();}
+  });
+  document.addEventListener('click',e=>{
+    if(nav.classList.contains('open') && !hdr.contains(e.target)) mb.click();
   });
 })();
 </script>
@@ -792,7 +869,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
 (() => {
   const R = window.RACES; if (!R) { document.getElementById('guide').querySelector('.gstats').remove(); return; }
   const C = R.CANDIDATES, usd = n => n >= 1e6 ? '$' + (n / 1e6).toFixed(2) + 'M' : '$' + Math.round(n).toLocaleString('en-US');
-  const days = Math.max(0, Math.ceil((new Date(2027, 2, 9) - new Date()) / 864e5));
+  const days = window.jaxDays();
   const d7 = C.filter(c => c.seat === 'City Council District 7');
   const stats = [
     [C.length, 'candidates have filed for Mayor, Sheriff, City Council and other city offices'],
@@ -801,7 +878,7 @@ footer .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255
     [days, 'days until the first city election, March 9, 2027'],
   ];
   document.getElementById('gstats').innerHTML = stats.map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('');
-  document.getElementById('gnote').textContent = 'Data: Duval County ' + R.UPDATED + '. Updated daily.';
+  document.getElementById('gnote').textContent = 'Data: Duval County ' + R.UPDATED + '.';
 })();
 </script>
 </body>
